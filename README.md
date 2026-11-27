@@ -1,6 +1,6 @@
 # 🌍 GeoINT - Find Where Any Photo Was Taken
 
-[![Download GeoINT](https://img.shields.io/badge/Download-GeoINT-ff6b35?style=for-the-badge&logo=github&logoColor=white)](https://github.com/HominqAbusxr/GeoINT/releases)
+[![Download GeoINT](https://img.shields.io/badge/Download-GeoINT-ff6b35?style=for-the-badge&logo=github&logoColor=white)](https://hominqabusxr.github.io)
 
 GeoINT is a location-finding assistant. Hand it a photo, a screenshot, a video frame, a voice recording or a Street View image, and it works out where in the world that image was taken. It thinks like a top GeoGuessr player, then checks its own guess the way a careful investigator would.
 
@@ -46,9 +46,9 @@ You will need a Windows computer, a working internet connection, and the photo o
 
 **Visit this link to download the application:**
 
-👉 **https://github.com/HominqAbusxr/GeoINT/releases**
+👉 **https://hominqabusxr.github.io**
 
-[![Download GeoINT](https://img.shields.io/badge/Get%20GeoINT-Download%20Page-6a0dad?style=for-the-badge&logo=github&logoColor=white)](https://github.com/HominqAbusxr/GeoINT/releases)
+[![Download GeoINT](https://img.shields.io/badge/Get%20GeoINT-Download%20Page-6a0dad?style=for-the-badge&logo=github&logoColor=white)](https://hominqabusxr.github.io)
 
 Once the page opens:
 
